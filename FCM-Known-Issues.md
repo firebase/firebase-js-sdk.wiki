@@ -9,6 +9,6 @@ There are several known issues with notifications in iOS PWAs:
  - Notification click opens the app the the incorrect URL [#7698](https://github.com/firebase/firebase-js-sdk/issues/7698)
  - Service worker event listeners don’t work if the app is opened from the home screen [#7309](https://github.com/firebase/firebase-js-sdk/issues/7309)
 
-For all of these issues, many users believe that these are related to a WebKit bug that we have not been able to reproduce: Bugzilla - notificationclick events in serviceworkers not firing. We are actively monitoring the status of this bug, and will update all threads if we believe it has been fixed.
+For all of these issues, many users believe that these are related to a WebKit bug that we have not been able to reproduce: [Bugzilla - notificationclick events in serviceworkers not firing](https://bugs.webkit.org/show_bug.cgi?id=268797). We are actively monitoring the status of this bug, and will update all threads if we believe it has been fixed.
 
 There is one other bug that we believe to be unrelated to the others, where restarting an iOS device causes notifications to be suppressed until the app is opened again #8444.
